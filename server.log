@@ -1,0 +1,22 @@
+2026-01-10 08:00:01 INFO Server started successfully
+2026-01-10 08:01:15 INFO User login successful for user admin
+2026-01-10 08:05:42 WARNING Disk usage is above 80 percent
+2026-01-10 08:10:09 INFO Request processed in 120 ms
+2026-01-10 08:15:33 ERROR Database connection failed
+2026-01-10 08:15:45 INFO Retrying database connection
+2026-01-10 08:16:02 INFO Database connection restored
+2026-01-10 08:30:11 WARNING Memory usage is high
+2026-01-10 08:45:27 INFO User logout successful for user admin
+2026-01-10 09:00:00 INFO Scheduled backup started
+2026-01-10 09:12:48 ERROR Backup failed disk is full
+2026-01-10 09:13:05 WARNING Cleaning old backup files
+2026-01-10 09:20:19 INFO Backup completed successfully
+2026-01-10 09:35:50 INFO Request processed in 95 ms
+2026-01-10 09:40:22 ERROR Timeout while calling payment service
+2026-01-10 09:41:00 WARNING Payment service response is slow
+2026-01-10 09:50:31 INFO User login successful for user guest
+2026-01-10 10:05:14 INFO Request processed in 110 ms
+2026-01-10 10:15:39 ERROR Unauthorized access attempt detected
+2026-01-10 10:30:00 INFO Server health check passed
+2026-01-10 10:45:12 WARNING Certificate expires in 10 days
+2026-01-10 11:00:00 INFO Server shutdown initiated
